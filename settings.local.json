@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"E:/spektrumcreative/spektrumhq/src/lib/supabase\" && mkdir -p \"E:/spektrumcreative/spektrumhq/src/types\")",
+      "Bash(ls -la /e/spektrumcreative/ 2>/dev/null || dir \"E:\\\\spektrumcreative\" 2>/dev/null)",
+      "Bash(cat > \"E:/spektrumcreative/.env.local.example\" << 'EOF'\n# Supabase\nNEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co\nNEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key\nSUPABASE_SERVICE_ROLE_KEY=your-service-role-key\n\n# n8n Webhook\nN8N_WEBHOOK_SECRET=your-webhook-secret\n\n# App\nNEXT_PUBLIC_APP_URL=http://localhost:3000\nEOF)",
+      "Bash(grep -r \"any\" /e/spektrumcreative/src --include=\"*.ts\" --include=\"*.tsx\" | grep -v \".gitkeep\" | grep -v \"//.*any\" || echo \"any tipi yok\"\ngrep -r \"className=\\\\\"[a-z]\" /e/spektrumcreative/src --include=\"*.tsx\" | head -5 || echo \"Tailwind class yok\")",
+      "Bash(ls \"E:/spektrumcreative/src/app/\\(public\\)/\")",
+      "Bash(ls /e/spektrumcreative/src/app/\\\\\\(admin\\\\\\)/ 2>/dev/null && ls /e/spektrumcreative/src/lib/supabase/ 2>/dev/null && ls /e/spektrumcreative/src/lib/navigation.ts 2>/dev/null && ls /e/spektrumcreative/src/components/features/ 2>/dev/null && ls /e/spektrumcreative/src/components/ui/ 2>/dev/null)",
+      "Bash(mkdir -p /e/spektrumcreative/src/components/ui && mkdir -p /e/spektrumcreative/src/components/features/admin)",
+      "Bash(mkdir -p /e/spektrumcreative/src/app/\\\\\\(admin\\\\\\)/crm/leads && mkdir -p /e/spektrumcreative/src/app/\\\\\\(admin\\\\\\)/crm/pipeline && mkdir -p /e/spektrumcreative/src/app/\\\\\\(admin\\\\\\)/crm/clients && mkdir -p /e/spektrumcreative/src/app/\\\\\\(admin\\\\\\)/projects && mkdir -p /e/spektrumcreative/src/app/\\\\\\(admin\\\\\\)/proposals && mkdir -p /e/spektrumcreative/src/app/\\\\\\(admin\\\\\\)/invoices && mkdir -p /e/spektrumcreative/src/app/\\\\\\(admin\\\\\\)/settings)",
+      "Bash(rm \"E:/spektrumcreative/src/app/\\(public\\)/page.tsx\" && rm \"E:/spektrumcreative/src/app/\\(admin\\)/page.tsx\")",
+      "Bash(ls \"E:/spektrumcreative/src/app/\" && ls \"E:/spektrumcreative/src/app/\\(admin\\)/\" && ls \"E:/spektrumcreative/src/app/\\(admin\\)/dashboard/\")"
+    ]
+  }
+}
